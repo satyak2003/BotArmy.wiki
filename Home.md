@@ -14,11 +14,15 @@ Because this mod utilizes advanced player-simulation logic, it requires a few de
 
 ### Requirements (Minecraft 26.2)
 
-* **[[Fabric Loader](https://fabricmc.net/)](https://fabricmc.net/)** (for version 26.2)
-* **[[Fabric API](https://modrinth.com/mod/fabric-api)](https://modrinth.com/mod/fabric-api)** (for version 26.2)
-* **[[Carpet Mod](https://modrinth.com/mod/carpet)](https://modrinth.com/mod/carpet)** *(Required! The Army Mod uses Carpet's backend engine to physically spawn the fake players).* (for version 26.2)
-* **[[Cloth Config API](https://modrinth.com/mod/cloth-config)](https://modrinth.com/mod/cloth-config)** (for version 26.2)
-* **[[ModMenu](https://modrinth.com/mod/modmenu)](https://modrinth.com/mod/modmenu)** (for version 26.2)
+* <img width="23" height="23" alt="21025855" src="https://github.com/user-attachments/assets/76e05660-159e-41e1-91fd-597d8dc675ae" /> **Fabric Loader - https://fabricmc.net/** (for version 26.2)
+
+* <img width="20" height="20" alt="1556249063-fabric-api" src="https://github.com/user-attachments/assets/4154c400-8884-4a82-90f2-e9d197edaf60" /> **Fabric API - https://modrinth.com/mod/fabric-api** (for version 26.2)
+
+* <img width="23" height="23" alt="9ad3a819cc2fc8fdaa74f09818ebf6c64cf2fb81" src="https://github.com/user-attachments/assets/f0b1d150-0acd-4929-ac8b-6049483423ed" />  **Carpet Mod - https://modrinth.com/mod/carpet** *(Required! The Army Mod uses Carpet's backend engine to physically spawn the fake players).* (for version 26.2)
+
+* <img width="23" height="23" alt="637289313020452406" src="https://github.com/user-attachments/assets/9d937a2c-ebf1-48ce-bceb-2d318e8d17ff" /> **Cloth Config API - https://modrinth.com/mod/cloth-config** (for version 26.2)
+
+* <img width="23" height="23" alt="5a20ed1450a0e1e79a1fe04e61bb4e5878bf1d20" src="https://github.com/user-attachments/assets/1eff90d5-f7ea-4879-a2fa-19559ecf34dd" /> **ModMenu - https://modrinth.com/mod/modmenu** (for version 26.2)
 
 ### How to Install
 
