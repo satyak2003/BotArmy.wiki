@@ -1,5 +1,5 @@
 # Welcome to the Bot Army Mod Wiki!
-<img width="1920" height="1080" alt="BotArmy-gitbanner" src="https://github.com/user-attachments/assets/82215779-4ee5-4597-8949-973e609086a6" />
+<img width="1920" alt="BotArmy-gitbanner" src="https://github.com/user-attachments/assets/82215779-4ee5-4597-8949-973e609086a6" />
 (Don't worry why it says god eye army, it is because that is how I initially named the mod..anyways)
 
 Welcome to the official documentation for the **Bot Army Mod**! This mod allows you to summon an elite army of PvP-capable bots to defend your base, patrol your world, or hunt down your enemies.
