@@ -11,11 +11,13 @@ Unlike standard Minecraft mobs, these bots utilize advanced 1.9+ combat mechanic
 
 Because this mod utilizes advanced player-simulation logic, it requires a few dependencies to run properly on your server or single-player world.
 
-### Requirements (Minecraft 1.21.11)
+### Requirements (Minecraft 26.2)
 
-* **[[Fabric Loader](https://fabricmc.net/)](https://fabricmc.net/)** (0.18.4 or higher)
-* **[[Fabric API](https://modrinth.com/mod/fabric-api)](https://modrinth.com/mod/fabric-api)**
-* **[[Carpet Mod](https://modrinth.com/mod/carpet)](https://modrinth.com/mod/carpet)** *(Required! The Army Mod uses Carpet's backend engine to physically spawn the fake players).*
+* **[[Fabric Loader](https://fabricmc.net/)](https://fabricmc.net/)** (for version 26.2)
+* **[[Fabric API](https://modrinth.com/mod/fabric-api)](https://modrinth.com/mod/fabric-api)** (for version 26.2)
+* **[[Carpet Mod](https://modrinth.com/mod/carpet)](https://modrinth.com/mod/carpet)** *(Required! The Army Mod uses Carpet's backend engine to physically spawn the fake players).* (for version 26.2)
+* **[[Cloth Config API](https://modrinth.com/mod/cloth-config)](https://modrinth.com/mod/cloth-config)** (for version 26.2)
+* **[[ModMenu](https://modrinth.com/mod/modmenu)](https://modrinth.com/mod/modmenu)** (for version 26.2)
 
 ### How to Install
 
@@ -30,35 +32,34 @@ Because this mod utilizes advanced player-simulation logic, it requires a few de
 
 All army controls are handled through the `/army` command. You must have OP permissions (Level 2+) to use these commands.
 
-| Command | Description |
-| --- | --- |
-| `/army spawn <count>` | Spawns a specified number of bots (up to 100) at your current location. |
-| `/army state idle` | Orders all bots to halt and hold their current position. |
-| `/army state patrol` | Orders all bots to begin roaming and securing the perimeter. |
-| `/army attack <target>` | Orders the entire army to swarm and eliminate a specific player/entity. |
-| `/army stop` | Cancels the current attack order and returns the army to the IDLE state. |
-
----
-
-## 🧠 Advanced Bot Intelligence
+## Advanced Bot Intelligence
 
 The Bot Army bots are programmed with a State Machine and survival logic.
 
-### ⚔️ Combat Classes
+## PvP Combat Classes
 
-When a bot spawns, it is randomly assigned a combat class:
+Bots are assigned distinct combat classes upon spawning. Each class utilizes its own state-machine driven AI.
 
-* **Shield Users (50%):** These bots will hold a shield in their offhand. They actively "block-hit," raising their shield while waiting for their weapon cooldown to recharge.
-* **Totem Users (50%):** These bots rely on a Totem of Undying. They play hyper-aggressively and focus entirely on offensive pressure.
+### Standard Classes
+* **Classic**: Basic melee combat behavior.
+* **Sword**: Specialized in closing distances, strafing, and landing consistent Sword hits.
+* **Axe**: Prioritizes heavy hits.
 
-### 🏃 Survival Instincts
+### Advanced Classes
+* **Crystal**: Equips Knockback swords and End Crystals. Executes rapid Obsidian placement, Crystal placement, and detonation combos while maintaining distance.
+* **Minecart**: Executes rapid TNT Minecart combos. Places rails, sets the cart, retreats, and detonates the cart with a fast-draw Flame Bow.
+* **Ground Mace**: Utilizes Wind Charges to launch itself into the air, tracks the target during freefall, and executes falling Mace smashes to trigger Density and Wind Burst.
+* **Elytra Mace**: The most advanced aerial combatant. Equips an Elytra, uses Firework Rockets to gain altitude, tracks targets from the sky, safely transitions to a Chestplate mid-air, and executes a terminal velocity Mace smash.
+
+
+### Survival Instincts
 
 Bots do not fight to the death blindly.
 
 * **Tactical Retreat:** If a bot falls below 4 hearts, it will turn its back to the enemy, sprint away, and eat a Golden Apple to heal.
 * **Cornered Rat Logic:** If you chase a healing bot and get too close (< 3 blocks), it will instantly cancel its healing, turn around, and strike you to create distance before running again.
 
-### 🔮 Anti-Stuck & Mobility
+###  Anti-Stuck & Mobility
 
 Bots actively monitor their own movement to ensure they never get trapped.
 
@@ -67,7 +68,7 @@ Bots actively monitor their own movement to ensure they never get trapped.
 
 ---
 
-## 👕 Real Skins & Spawning
+##  Real Skins & Spawning
 
 To ensure maximum immersion, bots do not use generic names. The mod features a built-in, hardcoded database of names (I know hardcoding is bad in general, I will improve this in later versions!!)
 
