@@ -29,9 +29,9 @@ Because this mod utilizes advanced player-simulation logic, it requires a few de
 
 ---
 
-## ⌨️ Commands & Usage
+## Commands & Usage
 
-All army controls are handled through the `/army` command. You must have OP permissions (Level 2+) to use these commands.
+All army controls are handled through the `/army` command. You must have OP permissions (Level 2+) to use these commands. For a complete list of commands and how to use check this page <a href="https://github.com/satyak2003/BotArmy/wiki/List-of-all-the-%22-army%22-commands">List of all commands </a>
 
 ## Advanced Bot Intelligence
 
@@ -53,14 +53,14 @@ Bots are assigned distinct combat classes upon spawning. Each class utilizes its
 * **Elytra Mace**: The most advanced aerial combatant. Equips an Elytra, uses Firework Rockets to gain altitude, tracks targets from the sky, safely transitions to a Chestplate mid-air, and executes a terminal velocity Mace smash.
 
 
-### Survival Instincts
+## Survival Instincts
 
 Bots do not fight to the death blindly.
 
 * **Tactical Retreat:** If a bot falls below 4 hearts, it will turn its back to the enemy, sprint away, and eat a Golden Apple to heal.
 * **Cornered Rat Logic:** If you chase a healing bot and get too close (< 3 blocks), it will instantly cancel its healing, turn around, and strike you to create distance before running again.
 
-###  Anti-Stuck & Mobility
+##  Anti-Stuck & Mobility
 
 Bots actively monitor their own movement to ensure they never get trapped.
 
